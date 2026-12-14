@@ -62,8 +62,8 @@ temporary test directories:
 - Multiple files: dotted stems (`a.b.in` → `a.b.out`) and non-`.in` files in
   the input directory are handled correctly.
 - Performance: worst-case size `T = 50`, `N = 50,000` random signed 32-bit
-  integers (seed 999, 2.5 million numbers) finished in 1.52 s best /
-  1.98 s median / 2.53 s slowest over 5 runs on a shared-CPU VM, producing
+  integers (seed 999, 2.5 million numbers) finished in 1.45 s best /
+  1.58 s median / 1.62 s slowest over 5 runs on a shared-CPU VM, producing
   50 answer lines (first five: 437, 436, 441, 435, 442).
 
 ## Run locally
